@@ -1890,9 +1890,17 @@
       "endpoint": "https://caliper-hub.caliper-io.workers.dev",
       "listingType": "live",
       "trialSupported": false,
-      "chains": ["base"],
+      "chains": [
+        "base",
+        "solana",
+        "arbitrum",
+        "polygon"
+      ],
       "payTo": {
-        "base": "0xFCA38fBeA44E3724457de7C6CdfD9C2314bd9d55"
+        "base": "0xFCA38fBeA44E3724457de7C6CdfD9C2314bd9d55",
+        "solana": "EJDkSTiJK87R5LvSEx1BvqJAtt2poAJwNCvexhaKMDoA",
+        "arbitrum": "0xFCA38fBeA44E3724457de7C6CdfD9C2314bd9d55",
+        "polygon": "0xFCA38fBeA44E3724457de7C6CdfD9C2314bd9d55"
       },
       "tools": [
         {
@@ -1911,7 +1919,7 @@
           "priceUsdt": 0.002
         },
         {
-          "name": "financeSecCompany",
+          "name": "secCompany",
           "description": "SEC EDGAR public company profile and recent 10-K, 10-Q, 8-K, and Form 4 filings.",
           "priceUsdt": 0.003
         },
@@ -1921,7 +1929,7 @@
           "priceUsdt": 0.002
         },
         {
-          "name": "cryptoEvmGas",
+          "name": "evmGas",
           "description": "Block-cited EIP-1559 base fee and 10th/50th/90th/99th priority-fee percentiles.",
           "priceUsdt": 0.001
         },
@@ -1936,7 +1944,16 @@
           "priceUsdt": 0.05
         }
       ],
-      "tags": ["x402", "base", "usdc", "dns", "sec-edgar", "security", "defi", "mcp"],
+      "tags": [
+        "x402",
+        "base",
+        "usdc",
+        "dns",
+        "sec-edgar",
+        "security",
+        "defi",
+        "mcp"
+      ],
       "addedAt": "2026-12-19"
     }
   ]
